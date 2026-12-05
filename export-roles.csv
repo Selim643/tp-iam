@@ -3,6 +3,7 @@ Odoo - Administrateur,Application role,""
 Odoo - CRM : commercial,Application role,""
 Odoo - CRM : responsable,Application role,""
 Odoo - Facturation,Application role,""
+Odoo - Facturation : administrateur,Application role,""
 Odoo - RH : agent,Application role,""
 Odoo - Utilisateur interne,Application role,""
 Administrateur Odoo,Business role,Odoo - Administrateur
@@ -11,3 +12,4 @@ Comptable back-office,Business role,Odoo - Facturation
 Direction,Business role,Odoo - RH : agent
 Employé,Business role,Odoo - Utilisateur interne
 Manager commercial,Business role,Odoo - CRM : commercial ; Odoo - CRM : responsable
+Responsable comptable,Business role,Odoo - Facturation ; Odoo - Facturation : administrateur
