@@ -8,6 +8,7 @@ services:
   midpoint_data:
     image: postgres:16-alpine
     container_name: tp-midpoint-db
+    restart: unless-stopped
     environment:
       - POSTGRES_PASSWORD=db.secret.pw.007
       - POSTGRES_USER=midpoint
@@ -44,6 +45,7 @@ services:
   midpoint_server:
     image: evolveum/midpoint:${MP_VER:-latest}-alpine
     container_name: tp-midpoint
+    restart: unless-stopped
     depends_on:
       data_init:
         condition: service_completed_successfully
@@ -73,6 +75,7 @@ services:
   odoo_db:
     image: postgres:15
     container_name: tp-odoo-db
+    restart: unless-stopped
     environment:
       - POSTGRES_DB=postgres
       - POSTGRES_USER=odoo
@@ -85,6 +88,7 @@ services:
   odoo:
     image: odoo:17.0
     container_name: tp-odoo
+    restart: unless-stopped
     depends_on: [odoo_db]
     environment:
       - HOST=odoo_db
