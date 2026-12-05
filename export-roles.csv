@@ -1,0 +1,13 @@
+role,archetype,roles_induits
+Odoo - Administrateur,Application role,""
+Odoo - CRM : commercial,Application role,""
+Odoo - CRM : responsable,Application role,""
+Odoo - Facturation,Application role,""
+Odoo - RH : agent,Application role,""
+Odoo - Utilisateur interne,Application role,""
+Administrateur Odoo,Business role,Odoo - Administrateur
+Agent commercial,Business role,Odoo - CRM : commercial
+Comptable back-office,Business role,Odoo - Facturation
+Direction,Business role,Odoo - RH : agent
+Employé,Business role,Odoo - Utilisateur interne
+Manager commercial,Business role,Odoo - CRM : commercial ; Odoo - CRM : responsable
