@@ -977,32 +977,13 @@
     </inducement>
     <requestable>true</requestable>
 </role>
-<role xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3" xmlns:c="http://midpoint.evolveum.com/xml/ns/public/common/common-3" xmlns:icfs="http://midpoint.evolveum.com/xml/ns/public/connector/icf-1/resource-schema-3" xmlns:org="http://midpoint.evolveum.com/xml/ns/public/common/org-3" xmlns:q="http://prism.evolveum.com/xml/ns/public/query-3" xmlns:ri="http://midpoint.evolveum.com/xml/ns/public/resource/instance-3" xmlns:t="http://prism.evolveum.com/xml/ns/public/types-3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" oid="e2000000-0000-0000-0000-000000000002" version="0">
-    <_metadata id="2">
-        <storage>
-            <createTimestamp xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3">2026-12-05T19:08:26.996Z</createTimestamp>
-            <creatorRef>
-                <t:oid>00000000-0000-0000-0000-000000000002</t:oid>
-                <t:relation xmlns="http://prism.evolveum.com/xml/ns/public/types-3">org:default</t:relation>
-                <t:type xmlns="http://prism.evolveum.com/xml/ns/public/types-3">c:UserType</t:type>
-            </creatorRef>
-            <createChannel xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3">http://midpoint.evolveum.com/xml/ns/public/common/channels-3#rest</createChannel>
-        </storage>
-        <process>
-            <requestTimestamp xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3">2026-12-05T19:08:26.968Z</requestTimestamp>
-            <requestorRef>
-                <t:oid>00000000-0000-0000-0000-000000000002</t:oid>
-                <t:relation xmlns="http://prism.evolveum.com/xml/ns/public/types-3">org:default</t:relation>
-                <t:type xmlns="http://prism.evolveum.com/xml/ns/public/types-3">c:UserType</t:type>
-            </requestorRef>
-        </process>
-    </_metadata>
+<role xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3" xmlns:c="http://midpoint.evolveum.com/xml/ns/public/common/common-3" xmlns:icfs="http://midpoint.evolveum.com/xml/ns/public/connector/icf-1/resource-schema-3" xmlns:org="http://midpoint.evolveum.com/xml/ns/public/common/org-3" xmlns:q="http://prism.evolveum.com/xml/ns/public/query-3" xmlns:ri="http://midpoint.evolveum.com/xml/ns/public/resource/instance-3" xmlns:t="http://prism.evolveum.com/xml/ns/public/types-3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" oid="e2000000-0000-0000-0000-000000000002" version="1">
     <name>Odoo - CRM : commercial</name>
     <description>Module CRM/Ventes : gestion de ses propres pistes et opportunités. Groupe(s) Odoo : sales_team.group_sale_salesman.</description>
-    <assignment id="1">
-        <_metadata id="3">
+    <assignment id="9">
+        <_metadata id="10">
             <storage>
-                <createTimestamp xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3">2026-12-05T19:08:26.996Z</createTimestamp>
+                <createTimestamp xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3">2026-12-05T20:29:23.342Z</createTimestamp>
                 <creatorRef>
                     <t:oid>00000000-0000-0000-0000-000000000002</t:oid>
                     <t:relation xmlns="http://prism.evolveum.com/xml/ns/public/types-3">org:default</t:relation>
@@ -1011,7 +992,7 @@
                 <createChannel xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3">http://midpoint.evolveum.com/xml/ns/public/common/channels-3#rest</createChannel>
             </storage>
             <process>
-                <requestTimestamp xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3">2026-12-05T19:08:26.968Z</requestTimestamp>
+                <requestTimestamp xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3">2026-12-05T20:29:23.222Z</requestTimestamp>
                 <requestorRef>
                     <t:oid>00000000-0000-0000-0000-000000000002</t:oid>
                     <t:relation xmlns="http://prism.evolveum.com/xml/ns/public/types-3">org:default</t:relation>
@@ -1019,14 +1000,14 @@
                 </requestorRef>
             </process>
             <provenance>
-                <acquisition id="4">
+                <acquisition id="11">
                     <actorRef>
                         <t:oid>00000000-0000-0000-0000-000000000002</t:oid>
                         <t:relation xmlns="http://prism.evolveum.com/xml/ns/public/types-3">org:default</t:relation>
                         <t:type xmlns="http://prism.evolveum.com/xml/ns/public/types-3">c:UserType</t:type>
                     </actorRef>
                     <channel xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3">http://midpoint.evolveum.com/xml/ns/public/common/channels-3#rest</channel>
-                    <timestamp xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3">2026-12-05T19:08:26.968Z</timestamp>
+                    <timestamp xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3">2026-12-05T20:29:23.220Z</timestamp>
                 </acquisition>
             </provenance>
         </_metadata>
@@ -1039,16 +1020,16 @@
     <iterationToken/>
     <archetypeRef oid="00000000-0000-0000-0000-000000000328" relation="org:default" type="c:ArchetypeType"/>
     <roleMembershipRef oid="00000000-0000-0000-0000-000000000328" relation="org:default" type="c:ArchetypeType">
-        <_metadata id="7">
+        <_metadata id="14">
             <storage>
-                <createTimestamp>2026-12-05T19:08:26.982Z</createTimestamp>
+                <createTimestamp>2026-12-05T20:29:23.320Z</createTimestamp>
             </storage>
             <provenance>
                 <assignmentPath>
                     <sourceRef oid="e2000000-0000-0000-0000-000000000002" relation="org:default" type="c:RoleType"/>
-                    <segment id="8">
+                    <segment id="15">
                         <segmentOrder>1</segmentOrder>
-                        <assignmentId>1</assignmentId>
+                        <assignmentId>9</assignmentId>
                         <targetRef oid="00000000-0000-0000-0000-000000000328" relation="org:default" type="c:ArchetypeType"/>
                         <matchingOrder>true</matchingOrder>
                     </segment>
@@ -1058,14 +1039,14 @@
     </roleMembershipRef>
     <activation>
         <effectiveStatus>enabled</effectiveStatus>
-        <enableTimestamp>2026-12-05T19:08:26.976Z</enableTimestamp>
+        <enableTimestamp>2026-12-05T20:29:23.242Z</enableTimestamp>
     </activation>
-    <inducement id="5">
+    <inducement id="12">
         <construction>
             <resourceRef oid="e1000000-0000-0000-0000-000000000002" relation="org:default" type="c:ResourceType"/>
             <kind>account</kind>
             <intent>default</intent>
-            <attribute id="6">
+            <attribute id="13">
                 <ref>ri:groups_id</ref>
                 <outbound>
                     <strength>strong</strength>
@@ -1483,6 +1464,107 @@
     </inducement>
     <requestable>false</requestable>
 </role>
+<role xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3" xmlns:c="http://midpoint.evolveum.com/xml/ns/public/common/common-3" xmlns:icfs="http://midpoint.evolveum.com/xml/ns/public/connector/icf-1/resource-schema-3" xmlns:org="http://midpoint.evolveum.com/xml/ns/public/common/org-3" xmlns:q="http://prism.evolveum.com/xml/ns/public/query-3" xmlns:ri="http://midpoint.evolveum.com/xml/ns/public/resource/instance-3" xmlns:t="http://prism.evolveum.com/xml/ns/public/types-3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" oid="e2000000-0000-0000-0000-000000000007" version="0">
+    <_metadata id="2">
+        <storage>
+            <createTimestamp xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3">2026-12-05T19:29:01.337Z</createTimestamp>
+            <creatorRef>
+                <t:oid>00000000-0000-0000-0000-000000000002</t:oid>
+                <t:relation xmlns="http://prism.evolveum.com/xml/ns/public/types-3">org:default</t:relation>
+                <t:type xmlns="http://prism.evolveum.com/xml/ns/public/types-3">c:UserType</t:type>
+            </creatorRef>
+            <createChannel xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3">http://midpoint.evolveum.com/xml/ns/public/common/channels-3#rest</createChannel>
+        </storage>
+        <process>
+            <requestTimestamp xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3">2026-12-05T19:29:01.268Z</requestTimestamp>
+            <requestorRef>
+                <t:oid>00000000-0000-0000-0000-000000000002</t:oid>
+                <t:relation xmlns="http://prism.evolveum.com/xml/ns/public/types-3">org:default</t:relation>
+                <t:type xmlns="http://prism.evolveum.com/xml/ns/public/types-3">c:UserType</t:type>
+            </requestorRef>
+        </process>
+    </_metadata>
+    <name>Odoo - Facturation : administrateur</name>
+    <description>Administration de la comptabilite. Groupe Odoo : account.group_account_manager.</description>
+    <assignment id="1">
+        <_metadata id="3">
+            <storage>
+                <createTimestamp xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3">2026-12-05T19:29:01.337Z</createTimestamp>
+                <creatorRef>
+                    <t:oid>00000000-0000-0000-0000-000000000002</t:oid>
+                    <t:relation xmlns="http://prism.evolveum.com/xml/ns/public/types-3">org:default</t:relation>
+                    <t:type xmlns="http://prism.evolveum.com/xml/ns/public/types-3">c:UserType</t:type>
+                </creatorRef>
+                <createChannel xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3">http://midpoint.evolveum.com/xml/ns/public/common/channels-3#rest</createChannel>
+            </storage>
+            <process>
+                <requestTimestamp xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3">2026-12-05T19:29:01.268Z</requestTimestamp>
+                <requestorRef>
+                    <t:oid>00000000-0000-0000-0000-000000000002</t:oid>
+                    <t:relation xmlns="http://prism.evolveum.com/xml/ns/public/types-3">org:default</t:relation>
+                    <t:type xmlns="http://prism.evolveum.com/xml/ns/public/types-3">c:UserType</t:type>
+                </requestorRef>
+            </process>
+            <provenance>
+                <acquisition id="4">
+                    <actorRef>
+                        <t:oid>00000000-0000-0000-0000-000000000002</t:oid>
+                        <t:relation xmlns="http://prism.evolveum.com/xml/ns/public/types-3">org:default</t:relation>
+                        <t:type xmlns="http://prism.evolveum.com/xml/ns/public/types-3">c:UserType</t:type>
+                    </actorRef>
+                    <channel xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3">http://midpoint.evolveum.com/xml/ns/public/common/channels-3#rest</channel>
+                    <timestamp xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3">2026-12-05T19:29:01.268Z</timestamp>
+                </acquisition>
+            </provenance>
+        </_metadata>
+        <targetRef oid="00000000-0000-0000-0000-000000000328" relation="org:default" type="c:ArchetypeType"/>
+        <activation>
+            <effectiveStatus>enabled</effectiveStatus>
+        </activation>
+    </assignment>
+    <iteration>0</iteration>
+    <iterationToken/>
+    <archetypeRef oid="00000000-0000-0000-0000-000000000328" relation="org:default" type="c:ArchetypeType"/>
+    <roleMembershipRef oid="00000000-0000-0000-0000-000000000328" relation="org:default" type="c:ArchetypeType">
+        <_metadata id="7">
+            <storage>
+                <createTimestamp>2026-12-05T19:29:01.324Z</createTimestamp>
+            </storage>
+            <provenance>
+                <assignmentPath>
+                    <sourceRef oid="e2000000-0000-0000-0000-000000000007" relation="org:default" type="c:RoleType"/>
+                    <segment id="8">
+                        <segmentOrder>1</segmentOrder>
+                        <assignmentId>1</assignmentId>
+                        <targetRef oid="00000000-0000-0000-0000-000000000328" relation="org:default" type="c:ArchetypeType"/>
+                        <matchingOrder>true</matchingOrder>
+                    </segment>
+                </assignmentPath>
+            </provenance>
+        </_metadata>
+    </roleMembershipRef>
+    <activation>
+        <effectiveStatus>enabled</effectiveStatus>
+        <enableTimestamp>2026-12-05T19:29:01.274Z</enableTimestamp>
+    </activation>
+    <inducement id="5">
+        <construction>
+            <resourceRef oid="e1000000-0000-0000-0000-000000000002" relation="org:default" type="c:ResourceType"/>
+            <kind>account</kind>
+            <intent>default</intent>
+            <attribute id="6">
+                <ref>ri:groups_id</ref>
+                <outbound>
+                    <strength>strong</strength>
+                    <expression>
+                        <value>30</value>
+                    </expression>
+                </outbound>
+            </attribute>
+        </construction>
+    </inducement>
+    <requestable>true</requestable>
+</role>
 <role xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3" xmlns:c="http://midpoint.evolveum.com/xml/ns/public/common/common-3" xmlns:icfs="http://midpoint.evolveum.com/xml/ns/public/connector/icf-1/resource-schema-3" xmlns:org="http://midpoint.evolveum.com/xml/ns/public/common/org-3" xmlns:q="http://prism.evolveum.com/xml/ns/public/query-3" xmlns:ri="http://midpoint.evolveum.com/xml/ns/public/resource/instance-3" xmlns:t="http://prism.evolveum.com/xml/ns/public/types-3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" oid="e3000000-0000-0000-0000-000000000001" version="0">
     <_metadata id="2">
         <storage>
@@ -1591,32 +1673,13 @@
         </focus>
     </autoassign>
 </role>
-<role xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3" xmlns:c="http://midpoint.evolveum.com/xml/ns/public/common/common-3" xmlns:icfs="http://midpoint.evolveum.com/xml/ns/public/connector/icf-1/resource-schema-3" xmlns:org="http://midpoint.evolveum.com/xml/ns/public/common/org-3" xmlns:q="http://prism.evolveum.com/xml/ns/public/query-3" xmlns:ri="http://midpoint.evolveum.com/xml/ns/public/resource/instance-3" xmlns:t="http://prism.evolveum.com/xml/ns/public/types-3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" oid="e3000000-0000-0000-0000-000000000002" version="0">
-    <_metadata id="2">
-        <storage>
-            <createTimestamp xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3">2026-12-05T19:08:28.292Z</createTimestamp>
-            <creatorRef>
-                <t:oid>00000000-0000-0000-0000-000000000002</t:oid>
-                <t:relation xmlns="http://prism.evolveum.com/xml/ns/public/types-3">org:default</t:relation>
-                <t:type xmlns="http://prism.evolveum.com/xml/ns/public/types-3">c:UserType</t:type>
-            </creatorRef>
-            <createChannel xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3">http://midpoint.evolveum.com/xml/ns/public/common/channels-3#rest</createChannel>
-        </storage>
-        <process>
-            <requestTimestamp xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3">2026-12-05T19:08:28.241Z</requestTimestamp>
-            <requestorRef>
-                <t:oid>00000000-0000-0000-0000-000000000002</t:oid>
-                <t:relation xmlns="http://prism.evolveum.com/xml/ns/public/types-3">org:default</t:relation>
-                <t:type xmlns="http://prism.evolveum.com/xml/ns/public/types-3">c:UserType</t:type>
-            </requestorRef>
-        </process>
-    </_metadata>
+<role xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3" xmlns:c="http://midpoint.evolveum.com/xml/ns/public/common/common-3" xmlns:icfs="http://midpoint.evolveum.com/xml/ns/public/connector/icf-1/resource-schema-3" xmlns:org="http://midpoint.evolveum.com/xml/ns/public/common/org-3" xmlns:q="http://prism.evolveum.com/xml/ns/public/query-3" xmlns:ri="http://midpoint.evolveum.com/xml/ns/public/resource/instance-3" xmlns:t="http://prism.evolveum.com/xml/ns/public/types-3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" oid="e3000000-0000-0000-0000-000000000002" version="1">
     <name>Agent commercial</name>
     <description>Commerciaux des départements Ventes directes (11100) et indirectes (11200) : module CRM.</description>
-    <assignment id="1">
-        <_metadata id="3">
+    <assignment id="9">
+        <_metadata id="10">
             <storage>
-                <createTimestamp xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3">2026-12-05T19:08:28.292Z</createTimestamp>
+                <createTimestamp xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3">2026-12-05T20:29:23.564Z</createTimestamp>
                 <creatorRef>
                     <t:oid>00000000-0000-0000-0000-000000000002</t:oid>
                     <t:relation xmlns="http://prism.evolveum.com/xml/ns/public/types-3">org:default</t:relation>
@@ -1625,7 +1688,7 @@
                 <createChannel xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3">http://midpoint.evolveum.com/xml/ns/public/common/channels-3#rest</createChannel>
             </storage>
             <process>
-                <requestTimestamp xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3">2026-12-05T19:08:28.241Z</requestTimestamp>
+                <requestTimestamp xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3">2026-12-05T20:29:23.515Z</requestTimestamp>
                 <requestorRef>
                     <t:oid>00000000-0000-0000-0000-000000000002</t:oid>
                     <t:relation xmlns="http://prism.evolveum.com/xml/ns/public/types-3">org:default</t:relation>
@@ -1633,14 +1696,14 @@
                 </requestorRef>
             </process>
             <provenance>
-                <acquisition id="4">
+                <acquisition id="11">
                     <actorRef>
                         <t:oid>00000000-0000-0000-0000-000000000002</t:oid>
                         <t:relation xmlns="http://prism.evolveum.com/xml/ns/public/types-3">org:default</t:relation>
                         <t:type xmlns="http://prism.evolveum.com/xml/ns/public/types-3">c:UserType</t:type>
                     </actorRef>
                     <channel xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3">http://midpoint.evolveum.com/xml/ns/public/common/channels-3#rest</channel>
-                    <timestamp xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3">2026-12-05T19:08:28.241Z</timestamp>
+                    <timestamp xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3">2026-12-05T20:29:23.515Z</timestamp>
                 </acquisition>
             </provenance>
         </_metadata>
@@ -1653,16 +1716,16 @@
     <iterationToken/>
     <archetypeRef oid="00000000-0000-0000-0000-000000000321" relation="org:default" type="c:ArchetypeType"/>
     <roleMembershipRef oid="00000000-0000-0000-0000-000000000321" relation="org:default" type="c:ArchetypeType">
-        <_metadata id="7">
+        <_metadata id="14">
             <storage>
-                <createTimestamp>2026-12-05T19:08:28.260Z</createTimestamp>
+                <createTimestamp>2026-12-05T20:29:23.544Z</createTimestamp>
             </storage>
             <provenance>
                 <assignmentPath>
                     <sourceRef oid="e3000000-0000-0000-0000-000000000002" relation="org:default" type="c:RoleType"/>
-                    <segment id="8">
+                    <segment id="15">
                         <segmentOrder>1</segmentOrder>
-                        <assignmentId>1</assignmentId>
+                        <assignmentId>9</assignmentId>
                         <targetRef oid="00000000-0000-0000-0000-000000000321" relation="org:default" type="c:ArchetypeType"/>
                         <matchingOrder>true</matchingOrder>
                     </segment>
@@ -1672,16 +1735,16 @@
     </roleMembershipRef>
     <activation>
         <effectiveStatus>enabled</effectiveStatus>
-        <enableTimestamp>2026-12-05T19:08:28.252Z</enableTimestamp>
+        <enableTimestamp>2026-12-05T20:29:23.524Z</enableTimestamp>
     </activation>
-    <inducement id="5">
+    <inducement id="12">
         <targetRef oid="e2000000-0000-0000-0000-000000000002" relation="org:default" type="c:RoleType"/>
     </inducement>
     <requestable>true</requestable>
     <autoassign>
         <enabled>true</enabled>
         <focus>
-            <mapping id="6">
+            <mapping id="13">
                 <name>auto-agent-commercial</name>
                 <strength>strong</strength>
                 <source>
@@ -2113,5 +2176,96 @@
         <targetRef oid="e2000000-0000-0000-0000-000000000006" relation="org:default" type="c:RoleType"/>
     </inducement>
     <requestable>false</requestable>
+</role>
+<role xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3" xmlns:c="http://midpoint.evolveum.com/xml/ns/public/common/common-3" xmlns:icfs="http://midpoint.evolveum.com/xml/ns/public/connector/icf-1/resource-schema-3" xmlns:org="http://midpoint.evolveum.com/xml/ns/public/common/org-3" xmlns:q="http://prism.evolveum.com/xml/ns/public/query-3" xmlns:ri="http://midpoint.evolveum.com/xml/ns/public/resource/instance-3" xmlns:t="http://prism.evolveum.com/xml/ns/public/types-3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" oid="e3000000-0000-0000-0000-000000000007" version="0">
+    <_metadata id="2">
+        <storage>
+            <createTimestamp xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3">2026-12-05T19:29:01.465Z</createTimestamp>
+            <creatorRef>
+                <t:oid>00000000-0000-0000-0000-000000000002</t:oid>
+                <t:relation xmlns="http://prism.evolveum.com/xml/ns/public/types-3">org:default</t:relation>
+                <t:type xmlns="http://prism.evolveum.com/xml/ns/public/types-3">c:UserType</t:type>
+            </creatorRef>
+            <createChannel xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3">http://midpoint.evolveum.com/xml/ns/public/common/channels-3#rest</createChannel>
+        </storage>
+        <process>
+            <requestTimestamp xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3">2026-12-05T19:29:01.435Z</requestTimestamp>
+            <requestorRef>
+                <t:oid>00000000-0000-0000-0000-000000000002</t:oid>
+                <t:relation xmlns="http://prism.evolveum.com/xml/ns/public/types-3">org:default</t:relation>
+                <t:type xmlns="http://prism.evolveum.com/xml/ns/public/types-3">c:UserType</t:type>
+            </requestorRef>
+        </process>
+    </_metadata>
+    <name>Responsable comptable</name>
+    <description>Responsable du service comptable : facturation et administration comptable. Attribution manuelle.</description>
+    <assignment id="1">
+        <_metadata id="3">
+            <storage>
+                <createTimestamp xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3">2026-12-05T19:29:01.465Z</createTimestamp>
+                <creatorRef>
+                    <t:oid>00000000-0000-0000-0000-000000000002</t:oid>
+                    <t:relation xmlns="http://prism.evolveum.com/xml/ns/public/types-3">org:default</t:relation>
+                    <t:type xmlns="http://prism.evolveum.com/xml/ns/public/types-3">c:UserType</t:type>
+                </creatorRef>
+                <createChannel xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3">http://midpoint.evolveum.com/xml/ns/public/common/channels-3#rest</createChannel>
+            </storage>
+            <process>
+                <requestTimestamp xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3">2026-12-05T19:29:01.435Z</requestTimestamp>
+                <requestorRef>
+                    <t:oid>00000000-0000-0000-0000-000000000002</t:oid>
+                    <t:relation xmlns="http://prism.evolveum.com/xml/ns/public/types-3">org:default</t:relation>
+                    <t:type xmlns="http://prism.evolveum.com/xml/ns/public/types-3">c:UserType</t:type>
+                </requestorRef>
+            </process>
+            <provenance>
+                <acquisition id="4">
+                    <actorRef>
+                        <t:oid>00000000-0000-0000-0000-000000000002</t:oid>
+                        <t:relation xmlns="http://prism.evolveum.com/xml/ns/public/types-3">org:default</t:relation>
+                        <t:type xmlns="http://prism.evolveum.com/xml/ns/public/types-3">c:UserType</t:type>
+                    </actorRef>
+                    <channel xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3">http://midpoint.evolveum.com/xml/ns/public/common/channels-3#rest</channel>
+                    <timestamp xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3">2026-12-05T19:29:01.435Z</timestamp>
+                </acquisition>
+            </provenance>
+        </_metadata>
+        <targetRef oid="00000000-0000-0000-0000-000000000321" relation="org:default" type="c:ArchetypeType"/>
+        <activation>
+            <effectiveStatus>enabled</effectiveStatus>
+        </activation>
+    </assignment>
+    <iteration>0</iteration>
+    <iterationToken/>
+    <archetypeRef oid="00000000-0000-0000-0000-000000000321" relation="org:default" type="c:ArchetypeType"/>
+    <roleMembershipRef oid="00000000-0000-0000-0000-000000000321" relation="org:default" type="c:ArchetypeType">
+        <_metadata id="7">
+            <storage>
+                <createTimestamp>2026-12-05T19:29:01.453Z</createTimestamp>
+            </storage>
+            <provenance>
+                <assignmentPath>
+                    <sourceRef oid="e3000000-0000-0000-0000-000000000007" relation="org:default" type="c:RoleType"/>
+                    <segment id="8">
+                        <segmentOrder>1</segmentOrder>
+                        <assignmentId>1</assignmentId>
+                        <targetRef oid="00000000-0000-0000-0000-000000000321" relation="org:default" type="c:ArchetypeType"/>
+                        <matchingOrder>true</matchingOrder>
+                    </segment>
+                </assignmentPath>
+            </provenance>
+        </_metadata>
+    </roleMembershipRef>
+    <activation>
+        <effectiveStatus>enabled</effectiveStatus>
+        <enableTimestamp>2026-12-05T19:29:01.448Z</enableTimestamp>
+    </activation>
+    <inducement id="5">
+        <targetRef oid="e2000000-0000-0000-0000-000000000005" relation="org:default" type="c:RoleType"/>
+    </inducement>
+    <inducement id="6">
+        <targetRef oid="e2000000-0000-0000-0000-000000000007" relation="org:default" type="c:RoleType"/>
+    </inducement>
+    <requestable>true</requestable>
 </role>
 </c:objects>
